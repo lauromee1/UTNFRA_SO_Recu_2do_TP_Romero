@@ -1,0 +1,18 @@
+---
+- name: 1. Crear estructura base /UTN
+  file:
+    path: /UTN
+    state: directory
+    mode: '0755'
+    
+- name: 2. Crear subdirectorio Profesor
+  file:
+    path: /UTN/Profesor
+    state: directory
+    mode: '0755'
+
+- name: 3. Crear subdirectorio Alumno
+  file:
+    path: /UTN/Alumno
+    state: directory
+    mode: '0755'

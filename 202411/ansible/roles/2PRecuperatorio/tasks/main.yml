@@ -1,8 +1,24 @@
 ---
-# tasks file for 2PRecuperatorio
+- name: 1. Crear grupo GProfesores
+  group:
+    name: GProfesores
+    state: present
 
- - name: "Rol: 2PRecuperatorio"
-   debug:
-     msg: "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+- name: 2. Crear grupo GAlumnos
+  group:
+    name: GAlumnos
+    state: present
 
+- name: 3. Crear usuario profesor y agregarlo a GProfesores
+  user:
+    name: profesor
+    groups: GProfesores
+    append: yes
+    state: present
 
+- name: 4. Crear usuario alumno y agregarlo a GAlumnos
+  user:
+    name: alumno
+    groups: GAlumnos
+    append: yes
+    state: present

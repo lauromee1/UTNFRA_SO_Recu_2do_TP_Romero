@@ -1,0 +1,16 @@
+---
+- name: 1. Asignar propiedad de /UTN/Alumno al usuario alumno (dueño)
+  file:
+    path: /UTN/Alumno
+    owner: alumno
+    group: GAlumnos
+    recurse: yes
+    state: directory
+
+- name: 2. Asignar propiedad de /UTN/Profesor al usuario profesor (dueño)
+  file:
+    path: /UTN/Profesor
+    owner: profesor
+    group: GProfesores
+    recurse: yes
+    state: directory

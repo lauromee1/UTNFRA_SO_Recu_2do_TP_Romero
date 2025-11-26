@@ -1,11 +1,12 @@
 ---
-- hosts: all
+- name: Playbook para configuracion de Usuarios y Carpetas UTN
+  hosts: localhost 
+  connection: local
+  gather_facts: no
+  become: yes
 
-  tasks:
-    - include_role:
-        name: 2PRecuperatorio
-    
-    - name: "Otra tarea"
-      debug:
-        msg: "Despues de la ejecucion del rol"
-
+  roles:
+    - 2PRecuperatorio
+    - Crea_Carpetas_romero
+    - Cambia_Propiedad_romero
+    - Sudoers_romero

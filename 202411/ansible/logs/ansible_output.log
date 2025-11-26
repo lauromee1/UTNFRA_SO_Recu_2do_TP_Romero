@@ -1,0 +1,112 @@
+2025-11-26 03:52:39,588 p=7073 u=lr n=ansible | - Role 2PRecuperatorio was created successfully
+2025-11-26 03:52:56,999 p=7076 u=lr n=ansible | - Role Crea_Carpetas_romero was created successfully
+2025-11-26 03:53:15,106 p=7078 u=lr n=ansible | - Role Cambia_Propiedad_romero was created successfully
+2025-11-26 03:53:25,166 p=7080 u=lr n=ansible | - Role Sudoers_romero was created successfully
+2025-11-26 04:00:32,095 p=7098 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:00:32,199 p=7098 u=lr n=ansible | PLAY [all] *************************************************************************************************************
+2025-11-26 04:00:32,199 p=7098 u=lr n=ansible | skipping: no hosts matched
+2025-11-26 04:00:32,199 p=7098 u=lr n=ansible | PLAY RECAP *************************************************************************************************************
+2025-11-26 04:05:01,830 p=7102 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:05:01,902 p=7102 u=lr n=ansible | PLAY [Playbook para configuracion de Usuarios y Carpetas UTN] **********************************************************
+2025-11-26 04:05:01,910 p=7102 u=lr n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] **************************************************************************
+2025-11-26 04:05:01,926 p=7102 u=lr n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2025-11-26 04:05:01,930 p=7102 u=lr n=ansible | PLAY RECAP *************************************************************************************************************
+2025-11-26 04:05:01,930 p=7102 u=lr n=ansible | localhost                  : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-11-26 04:07:02,853 p=7107 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:07:02,921 p=7107 u=lr n=ansible | PLAY [Playbook para configuracion de Usuarios y Carpetas UTN] **********************************************************
+2025-11-26 04:07:02,925 p=7107 u=lr n=ansible | TASK [2PRecuperatorio : Rol: 2PRecuperatorio] **************************************************************************
+2025-11-26 04:07:02,941 p=7107 u=lr n=ansible | ok: [localhost] => {
+    "msg": "Inicio de tareas dentro del Rol: 2PRecuperatorio"
+}
+2025-11-26 04:07:02,945 p=7107 u=lr n=ansible | PLAY RECAP *************************************************************************************************************
+2025-11-26 04:07:02,945 p=7107 u=lr n=ansible | localhost                  : ok=1    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-11-26 04:11:22,717 p=7131 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:11:22,785 p=7131 u=lr n=ansible | PLAY [Playbook para configuracion de Usuarios y Carpetas UTN] **********************************************************
+2025-11-26 04:11:22,789 p=7131 u=lr n=ansible | TASK [2PRecuperatorio : 1. Crear grupo GProfesores] ********************************************************************
+2025-11-26 04:11:23,061 p=7131 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:11:23,065 p=7131 u=lr n=ansible | TASK [2PRecuperatorio : 2. Crear grupo GAlumnos] ***********************************************************************
+2025-11-26 04:11:23,217 p=7131 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:11:23,217 p=7131 u=lr n=ansible | TASK [2PRecuperatorio : 3. Crear usuario profesor y agregarlo a GProfesores] *******************************************
+2025-11-26 04:11:23,533 p=7131 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:11:23,533 p=7131 u=lr n=ansible | TASK [2PRecuperatorio : 4. Crear usuario alumno y agregarlo a GAlumnos] ************************************************
+2025-11-26 04:11:23,733 p=7131 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:11:23,733 p=7131 u=lr n=ansible | PLAY RECAP *************************************************************************************************************
+2025-11-26 04:11:23,733 p=7131 u=lr n=ansible | localhost                  : ok=4    changed=4    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-11-26 04:22:16,267 p=7294 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:22:16,419 p=7294 u=lr n=ansible | PLAY [Playbook para configuracion de Usuarios y Carpetas UTN] **********************************************************
+2025-11-26 04:22:16,427 p=7294 u=lr n=ansible | TASK [2PRecuperatorio : 1. Crear grupo GProfesores] ********************************************************************
+2025-11-26 04:22:16,647 p=7294 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:22:16,647 p=7294 u=lr n=ansible | TASK [2PRecuperatorio : 2. Crear grupo GAlumnos] ***********************************************************************
+2025-11-26 04:22:16,779 p=7294 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:22:16,779 p=7294 u=lr n=ansible | TASK [2PRecuperatorio : 3. Crear usuario profesor y agregarlo a GProfesores] *******************************************
+2025-11-26 04:22:17,027 p=7294 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:22:17,027 p=7294 u=lr n=ansible | TASK [2PRecuperatorio : 4. Crear usuario alumno y agregarlo a GAlumnos] ************************************************
+2025-11-26 04:22:17,191 p=7294 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:22:17,195 p=7294 u=lr n=ansible | PLAY RECAP *************************************************************************************************************
+2025-11-26 04:22:17,195 p=7294 u=lr n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-11-26 04:26:18,715 p=7416 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:26:18,779 p=7416 u=lr n=ansible | ERROR! A playbook must be a list of plays, got a <class 'ansible.parsing.yaml.objects.AnsibleMapping'> instead: /home/lr/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml
+
+The error appears to be in '/home/lr/UTN-FRA_SO_Examenes/202411/ansible/playbook.yml': line 1, column 1, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+
+name: Playbook para configuracion de Usuarios y Carpetas UTN
+^ here
+
+2025-11-26 04:27:15,801 p=7419 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:27:15,869 p=7419 u=lr n=ansible | PLAY [Playbook para configuracion de Usuarios y Carpetas UTN] **********************************************************
+2025-11-26 04:27:15,873 p=7419 u=lr n=ansible | TASK [2PRecuperatorio : 1. Crear grupo GProfesores] ********************************************************************
+2025-11-26 04:27:16,081 p=7419 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:27:16,081 p=7419 u=lr n=ansible | TASK [2PRecuperatorio : 2. Crear grupo GAlumnos] ***********************************************************************
+2025-11-26 04:27:16,213 p=7419 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:27:16,217 p=7419 u=lr n=ansible | TASK [2PRecuperatorio : 3. Crear usuario profesor y agregarlo a GProfesores] *******************************************
+2025-11-26 04:27:16,461 p=7419 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:27:16,461 p=7419 u=lr n=ansible | TASK [2PRecuperatorio : 4. Crear usuario alumno y agregarlo a GAlumnos] ************************************************
+2025-11-26 04:27:16,625 p=7419 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:27:16,633 p=7419 u=lr n=ansible | PLAY RECAP *************************************************************************************************************
+2025-11-26 04:27:16,633 p=7419 u=lr n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-11-26 04:29:35,406 p=7543 u=lr n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that the implicit localhost does not match
+'all'
+
+2025-11-26 04:29:35,478 p=7543 u=lr n=ansible | PLAY [Playbook para configuracion de Usuarios y Carpetas UTN] **********************************************************
+2025-11-26 04:29:35,482 p=7543 u=lr n=ansible | TASK [2PRecuperatorio : 1. Crear grupo GProfesores] ********************************************************************
+2025-11-26 04:29:35,702 p=7543 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:29:35,702 p=7543 u=lr n=ansible | TASK [2PRecuperatorio : 2. Crear grupo GAlumnos] ***********************************************************************
+2025-11-26 04:29:35,838 p=7543 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:29:35,838 p=7543 u=lr n=ansible | TASK [2PRecuperatorio : 3. Crear usuario profesor y agregarlo a GProfesores] *******************************************
+2025-11-26 04:29:36,086 p=7543 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:29:36,090 p=7543 u=lr n=ansible | TASK [2PRecuperatorio : 4. Crear usuario alumno y agregarlo a GAlumnos] ************************************************
+2025-11-26 04:29:36,254 p=7543 u=lr n=ansible | ok: [localhost]
+2025-11-26 04:29:36,258 p=7543 u=lr n=ansible | TASK [Crea_Carpetas_romero : 1. Crear estructura base /UTN] ************************************************************
+2025-11-26 04:29:36,466 p=7543 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:29:36,466 p=7543 u=lr n=ansible | TASK [Crea_Carpetas_romero : 2. Crear subdirectorio Profesor] **********************************************************
+2025-11-26 04:29:36,602 p=7543 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:29:36,602 p=7543 u=lr n=ansible | TASK [Crea_Carpetas_romero : 3. Crear subdirectorio Alumno] ************************************************************
+2025-11-26 04:29:36,742 p=7543 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:29:36,746 p=7543 u=lr n=ansible | TASK [Cambia_Propiedad_romero : 1. Asignar propiedad de /UTN/Alumno al usuario alumno (dueño)] *************************
+2025-11-26 04:29:36,878 p=7543 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:29:36,882 p=7543 u=lr n=ansible | TASK [Cambia_Propiedad_romero : 2. Asignar propiedad de /UTN/Profesor al usuario profesor (dueño)] *********************
+2025-11-26 04:29:37,018 p=7543 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:29:37,022 p=7543 u=lr n=ansible | TASK [Sudoers_romero : 1. Agregar GProfesores a sudoers sin clave (NOPASSWD)] ******************************************
+2025-11-26 04:29:37,226 p=7543 u=lr n=ansible | changed: [localhost]
+2025-11-26 04:29:37,234 p=7543 u=lr n=ansible | PLAY RECAP *************************************************************************************************************
+2025-11-26 04:29:37,234 p=7543 u=lr n=ansible | localhost                  : ok=10   changed=6    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   

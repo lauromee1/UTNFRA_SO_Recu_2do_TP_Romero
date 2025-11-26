@@ -1,0 +1,8 @@
+---
+- name: 1. Agregar GProfesores a sudoers sin clave (NOPASSWD)
+  lineinfile:
+    path: /etc/sudoers
+    state: present
+    regexp: '^%GProfesores ALL='
+    line: '%GProfesores ALL=(ALL) NOPASSWD: ALL'
+    validate: /usr/sbin/visudo -cf %s
